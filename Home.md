@@ -2,18 +2,12 @@ Welcome to the mcs-lite-app wiki!
 
 
 
-## Support 
-## Support Android phone
+## Support MTK Inside  
 
-### MTK Inside chip.
+## Support MTK Inside Android phone
 #### List: OPPO R9, Sony XperiaXA, MEIZU pro6, 紅米.
 
-
-
-
-
 ## Support develop boards
-
 ### LinkIt smart 7688
 
  - Prepare a SD card.
