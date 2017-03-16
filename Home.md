@@ -6,9 +6,9 @@ Welcome to the mcs-lite-app wiki!
 
 
 ### Nvidia TX-1 
- - you should finish your Nvidia tx-1 getting start tutorial first.
- - Open a terminal
- - Install Node.js:
+ - You should finish your Nvidia tx-1 getting start tutorial first.
+ - Go to your ubuntu desktop, and open a terminal.
+ - Install Node.js, please input the following content to your terminal:
 ```
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
