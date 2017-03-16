@@ -1,9 +1,34 @@
 Welcome to the mcs-lite-app wiki!
 
+
+
+## Support 
+## Support Android phone
+
+### MTK Inside chip.
+#### List: OPPO R9, Sony XperiaXA, MEIZU pro6, 紅米.
+
+
+
+
+
 ## Support develop boards
 
-* LinkIt smart 7688
+### LinkIt smart 7688
 
+ - Prepare a SD card.
+ - 
+ - you should finish your LinkIt smart 7688 getting start tutorial first.
+ - ssh into your 7688, and open the SD card folder:
+```
+cd /Media/SD-P1
+cd /app
+```
+ - Running MCS-Lite server
+```
+node server
+```
+ - Enjoy it!
 
 ### Nvidia TX-1 
  - You should finish your Nvidia tx-1 getting start tutorial first.
@@ -24,3 +49,4 @@ node server
 ```
  - Enjoy it!
 
+### Raspberry pi3 
