@@ -5,7 +5,7 @@ Welcome to the mcs-lite-app wiki!
 * LinkIt smart 7688
 
 
-* Nvidia TX-1 
+### Nvidia TX-1 
  - you should finish your Nvidia tx-1 getting start tutorial first.
  - Open a terminal
  - Install Node.js:
