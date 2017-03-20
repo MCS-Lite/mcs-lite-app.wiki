@@ -1,6 +1,19 @@
 Welcome to the mcs-lite-app wiki!
 
 
+## AWS EC2 (ubuntu 16.02)
+```
+sudo apt-get update
+sudo apt-get install nodejs
+sudo apt-get install npm
+sudo apt-get install ffmpeg
+
+sudo npm install forever -g
+wget
+tar -xvf ./cloud.tar && cd cloud
+forever start sever.js
+
+```
 
 ## Support MTK Inside  
 
