@@ -10,6 +10,10 @@ MCS Lite will be required to run the network application platform components, in
 
 Whether you are applying to educational institutions, hardware and software teams, or a variety of business sites, and whether the computer host is in the public network or private domain, you can achieve first step of IoT networking through the MCS Lite.
 
+### License
+
+This project is open source! And we follow MIT License.
+
 ### Technique highlight
 
 #### Extra Lightweight
