@@ -1,3 +1,14 @@
+## Support List
+
+| OS | Device |   |
+|------------------|----------------|---|
+| Mac | any ||
+| Windows | support Xp, vista, 7, 10||
+| Android | OPPO R9, Sony XperiaXA, MEIZU pro6, 紅米. | MTK inside chip|
+| Linux | AWS EC2, c9cloud, heroku ||
+| Developement board | Linkit smart 7688, Raspberry, WRTnode2R, Nvidia TX1 ||
+| Router | Xiaomi router3  ||
+
 ## AWS EC2 (ubuntu 16.02)
 ```
 sudo apt-get update
