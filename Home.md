@@ -1,4 +1,4 @@
-Welcome to the mcs-lite-app wiki!
+# MCS Lite app wiki
 
 ## Introduction 
 
