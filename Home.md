@@ -15,5 +15,5 @@ Welcome to the mcs-lite-app wiki!
 1. We have boilerplates, UI..., and you will customize your project easily.
 
 
-## Support list
+## Supported platform
 
