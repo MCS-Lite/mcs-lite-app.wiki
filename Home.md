@@ -10,19 +10,15 @@ MCS Lite will be required to run the network application platform components, in
 
 Whether you are applying to educational institutions, hardware and software teams, or a variety of business sites, and whether the computer host is in the public network or private domain, you can achieve first step of IoT networking through the MCS Lite.
 
-### License
+## Technique highlight
 
-This project is open source! And we follow MIT License.
-
-### Technique highlight
-
-#### Extra Lightweight
+### Extra Lightweight
 
 1. Don't setup VM or docker container, you just click MCS Lite executable file directly and it will give you a full private cloud.
 2. Just prepare an USB flash drive, you will have a full cloud platform!
 3. Supported more than 10 platforms! (win XP up, mac, linux, android, openWRT ...) 
 
-#### Customize everything
+### Customize everything
 
 1. We have boilerplates, UI..., and you will customize your project easily.
 
@@ -36,3 +32,7 @@ This project is open source! And we follow MIT License.
 | Linux | AWS EC2, c9cloud, heroku ||
 | Developement board | Linkit smart 7688, Raspberry, WRTnode2R, Nvidia TX1 ||
 | Router | Xiaomi router3  ||
+
+## License
+
+This project is open source! And we follow MIT License.
