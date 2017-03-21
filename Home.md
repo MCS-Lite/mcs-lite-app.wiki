@@ -33,6 +33,8 @@ Whether you are applying to educational institutions, hardware and software team
 | Developement board | Linkit smart 7688, Raspberry, WRTnode2R, Nvidia TX1 ||
 | Router | Xiaomi router3  ||
 
+[More detail](https://github.com/iamblue/mcs-lite-app/wiki/Supported-platform)
+
 ## License
 
 This project is open source! And we follow MIT License.
