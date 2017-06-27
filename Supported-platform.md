@@ -32,12 +32,13 @@ forever start sever.js
 ### LinkIt smart 7688
 
  - Prepare a SD card.
- - 
- - you should finish your LinkIt smart 7688 getting start tutorial first.
+ - Download this [file](https://s3-ap-southeast-1.amazonaws.com/mtk.linkit/mcs-lite-app/7688.tar)
+ - Copy this file to your SD card, and put SD card into your 7688.
+ (ps. you should finish your LinkIt smart 7688 getting start tutorial first.)
  - ssh into your 7688, and open the SD card folder:
 ```
 cd /Media/SD-P1
-cd /app
+tar -xvf ./7688.tar
 ```
  - Running MCS-Lite server
 ```
